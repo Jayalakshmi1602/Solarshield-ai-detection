@@ -1,6 +1,6 @@
 # SolarShield - AI-Powered Solar Panel Fault Detection
 
-**Live Demo:** Click here : https://solarshield-ai-photovoltaic-monitor.onrender.com/
+**Live Demo:** Click here to view the project: https://solarshield-ai-photovoltaic-monitor.onrender.com/
 
 ## Overview
 SolarShield is an AI-powered system that detects faults in solar panels using image classification. It enables early fault detection, reduces manual inspection time, and improves overall solar energy efficiency.
